@@ -1,0 +1,154 @@
+{
+    "phones":{
+        "iphone":{
+            "brand":"Apple",
+            "name":"Apple iPhone 12 Pro",
+            "price":8800,
+            "space":"128GB",
+            "ram":"6GB",
+            "screen":"6.1",
+            "img":"https://m.media-amazon.com/images/I/71b+EZksqEL._AC_SY741_.jpg"
+        },
+        "iphone1":{
+            "brand":"Redmi",
+            "name":"Redmi A3",
+            "price":1800,
+            "space":"128GB",
+            "ram":"6GB",
+            "screen":"6.7",
+            "img":"https://img-prd-pim.poorvika.com/cdn-cgi/image/width=500,height=400,quality=75/product/redmi-a3-olive-green-128gb-6gb-ram-front-back-view.png"
+        },
+        "iphone2":{
+            "name":"Apple iPhone 12",
+            "price":7500,
+            "space":"128GB",
+            "ram":"6GB",
+            "screen":"6.1",
+            "img":"https://pepcell.com/cdn/shop/files/iPhone1264GB.png?v=1694082754&width=713"
+        },
+        "iphone3":{
+            "name":"Apple iPhone 7 Plus",
+            "price":2800,
+            "space":"32GB",
+            "ram":"3GB",
+            "screen":"5.5",
+            "img":"https://www.janado.de/cdn/shop/products/apple-iphone-7-plus-32gb-rosegold_1097x.png?v=1733835649"
+        },
+        "iphone4":{
+            "name":"Samsung A06",
+            "price":2500,
+            "space":"64GB",
+            "ram":"4Gb",
+            "screen":"6.7",
+            "img":"https://pepcell.com/cdn/shop/files/samsunga06fb.png?v=1728046861&width=713"
+        },
+        "iphone5":{
+            "name":"Apple iPhone 11 ",
+            "price":5500,
+            "space":"64GB",
+            "ram":"8GB",
+            "screen":"6.1",
+            "img":"https://media.tracfone.com/wps/contenthandler/dav/content/libraries/wcm.library.phones/components/GPAPI11C64BKP/wcm.comps.image/st_ecom_large.png"
+        },
+        "iphone6":{
+            "name":"Apple iPhone XR",
+            "price":4800,
+            "space":"64GB",
+            "ram":"3GB",
+            "screen":"6.1",
+            "img":"https://m.media-amazon.com/images/I/519KIlHA2wL._AC_SL1024_.jpg"
+        },
+        "iphone7":{
+            "name":"Huawei Nova 12i",
+            "price":5499,
+            "space":"256GB",
+            "ram":"8GB",
+            "screen":"6.7",
+            "img":"https://pepcell.com/cdn/shop/files/huawei12ifrontandback.png?v=1720088239&width=1946"
+        },
+        "iphone8":{
+            "name":"Apple iPhone 7",
+            "price":2500,
+            "space":"256GB",
+            "ram":"4GB",
+            "screen":"4.7",
+            "img":"https://files.refurbed.io/ii/32-gb-schwarz-1562570275.jpg"
+        }  
+    },
+    "Tablets":{
+        "tablet1":{
+            "name":"iPad 9 (2021) | 10.2",
+            "price":5500,
+            "space":"64GB",
+            "ram":"4GB",
+            "screen":"10.2",
+            "img":"https://m.media-amazon.com/images/I/61ya9r7+jxL._AC_SL1500_.jpg"
+        },
+        "tablet2":{
+            "name":"iPad 6 (2018) | 9.7",
+            "price":400,
+            "space":"128GB",
+            "ram":"2GB",
+            "screen":"9.7",
+            "img":"https://files.refurbed.io/ii/32-gb-gold-lte-wifi-1563814510.jpg?t=fitdesign&h=600&w=800&t=convert&f=webp"
+        },
+        "tablet3":{
+            "name":"Samsung Galaxy Tab A9",
+            "price":6000,
+            "space":"128GB",
+            "ram":"6GB",
+            "screen":"10.1",
+            "img":"https://d2x1ielih67ej4.cloudfront.net/media/3a/e6/dc/1705424979/SM-X110NDBAEUB%201.webp"     
+        },
+        "tablet4":{
+            "name":"Samsung Galaxy Tab S7 Wi-Fi",
+            "price":250,
+            "space":"256GB",
+            "ram":"6GB",
+            "screen":"11",
+            "img":"https://m.media-amazon.com/images/I/610Bn3iYSzL.__AC_SX300_SY300_QL70_FMwebp_.jpg"
+        },
+        "tablet5":{
+            "name":"Galaxy Tab S10 Ultra 5G(14.6)",
+            "price":11002,
+            "space":"512GB",
+            "ram":"12GB",
+            "screen":"14.6",
+            "img":"https://images.samsung.com/is/image/samsung/p6pim/levant/sm-x926bzsemea/gallery/levant-galaxy-tab-s10-ultra-sm-x920-sm-x926bzsemea-543638919?$684_547_PNG$"
+        }
+    },
+    "Laptops":{
+        "laptop1":{
+            "name":"Dell Inspiron 15 3000 15.6-inch Full HD 11th Gen",
+            "price":2000,
+            "space":"500GB",
+            "ram":"14GB",
+            "screen":"15.6",
+            "img":"./assets/laptops/dell-insprion.png"
+        },
+        "laptop2":{
+            "name":"HP ProBook 440 G4 Business Laptop",
+            "price":3000,
+            "space":"256GB",
+            "ram":"16GB",
+            "screen":"14",
+            "img":"./assets/laptops/hp-probook.png"
+        },
+        "laptop3":{
+            "name":"Fujitsu LIFEBOOK AH512",
+            "price":1300,
+            "space":"500GB",
+            "ram":"4GB",
+            "screen":"15.6",
+            "img":"./assets/laptops/Fitjistu-lifebook.png"
+        },
+        "laptop4":{
+            "name":"Lenovo B50-80 laptop - i3 5th Gen",
+            "price":1800,
+            "space":"500GB",
+            "ram":"4GB",
+            "screen":"15.6",
+            "img":"./assets/laptops/lenovo-b50.png"
+        }
+    }
+}
